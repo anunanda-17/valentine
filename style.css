@@ -1,0 +1,113 @@
+/* GENERAL STYLES */
+body {
+    margin: 0;
+    font-family: Arial;
+    text-align: center;
+    color: white;
+    overflow: hidden;
+    background: #8B0000;
+}
+
+h1 {
+    margin-top: 80px;
+    font-size: 2.2rem;
+    transition: all 0.3s ease;
+}
+
+button {
+    padding: 12px 28px;
+    font-size: 1.1rem;
+    border: none;
+    border-radius: 30px;
+    margin: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#yesBtn {
+    background: white;
+    color: #8B0000;
+    font-weight: bold;
+    position: relative;
+    z-index: 5;
+}
+
+#noBtn {
+    background: black;
+    color: white;
+}
+
+#guiltText {
+    margin-top: 15px;
+    min-height: 180px;
+    font-size: 1.1rem;
+}
+
+/* FLOATING HEARTS */
+.heart {
+    position: absolute;
+    font-size: 20px;
+    animation: float 6s linear infinite;
+}
+
+@keyframes float {
+    0% {transform: translateY(100vh);}
+    100% {transform: translateY(-10vh); opacity: 0;}
+}
+
+/* PAGE STYLES */
+.page {
+    display: none;
+    min-height: 100vh;
+    padding-top: 50px;
+}
+
+.page.active {
+    display: block;
+}
+
+/* PAGE 2: HUGGING CAT */
+.huggingCat {
+    width: 200px;
+    margin-top: 30px;
+}
+
+#nextBtn {
+    padding: 10px 25px;
+    font-size: 1.1rem;
+    border: none;
+    border-radius: 20px;
+    margin-top: 20px;
+    cursor: pointer;
+}
+
+/* PAGE 3: LOVE PAGE WITH COUPLE PHOTO BACKGROUND */
+.lovePage {
+    background-image: url('us.jpeg'); /* couple photo */
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    width:100vw;
+    height:100vh;
+    overflow:hidden;
+    color: white;
+    text-shadow: 2px 2px 8px black;
+    padding-top: 50px;
+}
+
+.lovePage h1 {
+    animation: glow 1s infinite alternate;
+    font-size: 2.2rem;
+}
+
+@keyframes glow {
+    from {text-shadow: 0 0 5px #fff;}
+    to {text-shadow: 0 0 20px #ff69b4;}
+}
+
+.shayari {
+    font-size: 1.3rem;
+    margin: 20px;
+    min-height: 120px;
+    white-space: pre-line;
+}
